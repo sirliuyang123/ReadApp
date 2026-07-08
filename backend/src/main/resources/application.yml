@@ -1,0 +1,21 @@
+server:
+  port: 8090
+
+spring:
+  application:
+    name: readapp-backend
+  servlet:
+    multipart:
+      max-file-size: 120MB
+      max-request-size: 130MB
+
+readapp:
+  conversion:
+    default-target-format: EPUB
+    allowed-target-formats:
+      - EPUB
+      - TXT
+      - HTML
+  translation:
+    storage-dir: data/translations
+    segment-size: 8
